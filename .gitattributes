@@ -1,0 +1,6 @@
+# Count SQL in GitHub's language stats (Linguist treats .sql as "data" by default)
+*.sql linguist-detectable=true linguist-language=SQL
+
+# Generated seed data & CSVs: exclude from language stats and collapse in diffs
+sql/02_data/01_seed_data.sql linguist-generated=true
+data/*.csv linguist-generated=true
