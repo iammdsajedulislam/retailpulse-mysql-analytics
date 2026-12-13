@@ -1,0 +1,26 @@
+supplier_id,supplier_name,country,contact_email,lead_time_days,rating
+1,Gomez-Johns,United States,sales@gomezjohns.com,25,3.4
+2,Vargas-Ford,Vietnam,sales@vargasford.com,33,4.1
+3,"Villarreal, Smith and Sampson",China,sales@villarrealsmithand.com,40,4.7
+4,Patton-Wilson,United States,sales@pattonwilson.com,25,4.9
+5,Ferrell Inc,China,sales@ferrellinc.com,40,3.1
+6,"Benson, Hutchinson and Clark",United States,sales@bensonhutchinsonan.com,6,4.7
+7,"Johnson, Ayala and Jones",United States,sales@johnsonayalaandjon.com,25,4.8
+8,Tran PLC,United States,sales@tranplc.com,20,4.5
+9,"Butler, Peterson and Perez",United States,sales@butlerpetersonandp.com,11,2.8
+10,Cortez Group,India,sales@cortezgroup.com,29,3.0
+11,Medina Ltd,United States,sales@medinaltd.com,17,3.1
+12,"Smith, Brown and Coffey",United States,sales@smithbrownandcoffe.com,29,3.3
+13,Walls-Green,United States,sales@wallsgreen.com,45,4.9
+14,"Moore, Noble and Smith",United States,sales@moorenobleandsmith.com,6,3.7
+15,Jones-Miller,United States,sales@jonesmiller.com,24,4.9
+16,"Stein, Coleman and Clarke",United States,sales@steincolemanandcla.com,38,4.1
+17,Taylor Group,United States,sales@taylorgroup.com,9,2.8
+18,King Group,Germany,sales@kinggroup.com,7,3.5
+19,"Boone, Chapman and Jenkins",China,sales@boonechapmanandjen.com,8,3.7
+20,Boyd-Howell,United States,sales@boydhowell.com,11,4.0
+21,Greene-Baker,China,sales@greenebaker.com,5,3.4
+22,Rodgers-Richardson,China,sales@rodgersrichardson.com,40,3.3
+23,Jones-Davis,China,sales@jonesdavis.com,36,4.0
+24,"Faulkner, Whitaker and Acosta",South Korea,sales@faulknerwhitakeran.com,26,4.1
+25,Hall-Davis,United States,sales@halldavis.com,42,3.8

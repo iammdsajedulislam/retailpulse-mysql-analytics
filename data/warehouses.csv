@@ -1,0 +1,6 @@
+warehouse_id,warehouse_name,city,region_id,capacity_units
+1,Northeast Fulfillment Center,New York,1,60000
+2,Southeast Fulfillment Center,Atlanta,2,60000
+3,Midwest Fulfillment Center,Chicago,3,60000
+4,Southwest Fulfillment Center,Dallas,4,40000
+5,West Fulfillment Center,Los Angeles,5,40000

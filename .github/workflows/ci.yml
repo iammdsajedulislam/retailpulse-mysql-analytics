@@ -1,0 +1,35 @@
+name: MySQL CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    services:
+      mysql:
+        image: mysql:8.0
+        env:
+          MYSQL_ROOT_PASSWORD: root
+        ports: ["3306:3306"]
+        options: >-
+          --health-cmd="mysqladmin ping -proot" --health-interval=5s --health-timeout=5s --health-retries=20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: Verify the seed data is reproducible
+        run: |
+          pip install -r requirements.txt
+          python scripts/generate_data.py
+          git diff --exit-code -- sql/02_data data || (echo "Seed data is out of date - re-run the generator" && exit 1)
+
+      - name: Build database, run every SQL file and the 20-test suite
+        env:
+          MYSQL: mysql -h 127.0.0.1 -P 3306 -u root -proot
+        run: ./scripts/run_all.sh

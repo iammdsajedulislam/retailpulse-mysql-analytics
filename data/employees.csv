@@ -1,0 +1,31 @@
+employee_id,first_name,last_name,email,job_title,manager_id,region_id,hire_date,salary,is_active
+1,Keith,Thomas,keith.thomas@retailpulse.com,Chief Executive Officer,,,2015-01-28,318300.0,True
+2,James,Garcia,james.garcia@retailpulse.com,VP of Sales,1,,2017-04-09,215000.0,True
+3,Victoria,Jones,victoria.jones@retailpulse.com,VP of Operations,1,,2017-04-17,186900.0,True
+4,Jacqueline,Steele,jacqueline.steele@retailpulse.com,Regional Sales Manager,2,1,2018-07-09,112400.0,True
+5,Russell,Bartlett,russell.bartlett@retailpulse.com,Regional Sales Manager,2,2,2018-06-10,114400.0,True
+6,Christopher,Smith,christopher.smith@retailpulse.com,Regional Sales Manager,2,3,2019-02-06,120100.0,True
+7,Christina,Bennett,christina.bennett@retailpulse.com,Regional Sales Manager,2,4,2021-06-05,139800.0,True
+8,Kristy,Martinez,kristy.martinez@retailpulse.com,Regional Sales Manager,2,5,2018-05-27,129000.0,True
+9,Kathryn,Rhodes,kathryn.rhodes@retailpulse.com,Sales Representative,4,1,2019-08-03,70000.0,True
+10,Jimmy,Miller,jimmy.miller@retailpulse.com,Sales Representative,5,2,2021-05-30,67100.0,True
+11,Gregory,Bowen,gregory.bowen@retailpulse.com,Sales Representative,6,3,2023-08-22,54400.0,True
+12,Jeremy,Garcia,jeremy.garcia@retailpulse.com,Sales Representative,7,4,2019-01-05,70100.0,True
+13,Melinda,Burke,melinda.burke@retailpulse.com,Sales Representative,8,5,2024-04-15,61800.0,True
+14,Sabrina,West,sabrina.west@retailpulse.com,Sales Representative,4,1,2023-06-07,73000.0,True
+15,Alec,Evans,alec.evans@retailpulse.com,Sales Representative,5,2,2023-11-24,71900.0,True
+16,Melissa,Patterson,melissa.patterson@retailpulse.com,Sales Representative,6,3,2022-10-17,62900.0,True
+17,Linda,Bonilla,linda.bonilla@retailpulse.com,Sales Representative,7,4,2021-11-01,54300.0,True
+18,Robert,Eaton,robert.eaton@retailpulse.com,Sales Representative,8,5,2020-01-01,70800.0,True
+19,Gina,Parrish,gina.parrish@retailpulse.com,Sales Representative,4,1,2019-10-03,58000.0,True
+20,Joan,Young,joan.young@retailpulse.com,Sales Representative,5,2,2019-07-20,75900.0,True
+21,Valerie,Peterson,valerie.peterson@retailpulse.com,Sales Representative,6,3,2022-05-20,67600.0,True
+22,Michele,Ware,michele.ware@retailpulse.com,Sales Representative,7,4,2024-02-19,71200.0,True
+23,Angela,Cook,angela.cook@retailpulse.com,Sales Representative,8,5,2022-11-23,52300.0,True
+24,Eric,Roberts,eric.roberts@retailpulse.com,Sales Representative,4,1,2020-09-06,75500.0,True
+25,Michael,Smith,michael.smith@retailpulse.com,Sales Representative,5,2,2024-03-30,63200.0,True
+26,Larry,Shaw,larry.shaw@retailpulse.com,Sales Representative,6,3,2023-07-06,55200.0,True
+27,Ryan,Martinez,ryan.martinez@retailpulse.com,Sales Representative,7,4,2024-01-22,62900.0,True
+28,Nathaniel,Hensley,nathaniel.hensley@retailpulse.com,Sales Representative,8,5,2023-12-22,61500.0,True
+29,James,Padilla,james.padilla@retailpulse.com,Sales Representative,4,1,2023-05-27,74600.0,True
+30,Michael,Scott,michael.scott@retailpulse.com,Sales Representative,5,2,2023-02-19,63300.0,False

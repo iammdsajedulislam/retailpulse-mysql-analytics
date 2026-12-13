@@ -1,0 +1,14 @@
+# One command to get a running MySQL 8 with the RetailPulse database built:
+#   docker compose up -d
+#   docker compose exec db mysql -uroot -proot retailpulse
+services:
+  db:
+    image: mysql:8.0
+    container_name: retailpulse-mysql
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+    ports:
+      - "3306:3306"
+    volumes:
+      - ./:/project:ro
+      - ./docker/init.sh:/docker-entrypoint-initdb.d/init.sh:ro

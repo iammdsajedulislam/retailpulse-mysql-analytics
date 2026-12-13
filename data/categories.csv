@@ -1,0 +1,21 @@
+category_id,category_name,parent_category_id
+1,Electronics,
+2,Home & Kitchen,
+3,Fashion,
+4,Sports & Outdoors,
+5,Beauty & Health,
+6,Books & Media,
+7,Smartphones & Accessories,1
+8,Computers & Tablets,1
+9,Audio,1
+10,Cookware,2
+11,Home Decor,2
+12,Men's Apparel,3
+13,Women's Apparel,3
+14,Footwear,3
+15,Fitness Equipment,4
+16,Camping & Hiking,4
+17,Skincare,5
+18,Personal Care,5
+19,Books,6
+20,Video Games,6
